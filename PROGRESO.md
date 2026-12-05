@@ -121,3 +121,11 @@ URL de los QR físicos: `https://cordobapp.com/bienvenida.html?apt=NUMERO`
 - **Sin WebP autoalojado**: las imágenes se sirven desde Wikimedia (que ya genera miniaturas optimizadas por ancho); se usa `srcset` con sus variantes en lugar de descargar/convertir, al no existir pipeline de build ni herramientas de conversión.
 - **Enlaces de Civitatis siempre en `/es/`**: son las URLs verificadas; Civitatis ofrece el cambio de idioma al visitante. No se inventaron slugs por idioma.
 - **Los enlaces de afiliado sin ID configurado se generan limpios** (sin parámetro): funcionan igual para el usuario, solo que sin comisión.
+
+## Cambios de diciembre 2026
+
+> Sustituyen a lo que digan las secciones anteriores sobre modo oscuro y chat IA.
+
+- **Modo oscuro eliminado**: la web se ve siempre en claro.
+- **Icono de los cubiertos** corregido.
+- **Asistente IA eliminado de la web**: botón flotante, ventana de chat, "Preguntar al asistente" en las fichas y "Ajustar con el asistente" en el planificador. `worker/` y `README-chat-ia.md` se conservan en el repositorio sin uso. **Pendiente del propietario**: borrar el Worker en Cloudflare y revocar su clave de API. Deja de estar pendiente su redespliegue. Caché del service worker en `cordoba-v14`.

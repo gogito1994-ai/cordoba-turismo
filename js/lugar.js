@@ -233,7 +233,6 @@ document.addEventListener("DOMContentLoaded", () => {
           <div class="lugar-actions">
             <a class="btn btn-outline-dark" href="/mapa.html?focus=${place.id}">${Icon("map")} ${t("lugar_view_map")}</a>
             <button class="btn btn-outline-dark favorite-btn route-btn" data-id="${place.id}" data-name="${nombre}">${Icon("heart")} <span class="route-btn-label"></span></button>
-            <a class="btn btn-outline-dark" href="/index.html?ask=${encodeURIComponent(t("chat_ask_prefill", { name: nombre }))}">${Icon("chat")} ${t("lugar_ask_assistant")}</a>
           </div>
         </div>
 

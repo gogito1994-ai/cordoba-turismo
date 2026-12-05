@@ -1,4 +1,4 @@
-const CACHE_NAME = "cordoba-v13";
+const CACHE_NAME = "cordoba-v14";
 
 const APP_SHELL = [
   "index.html",
@@ -35,7 +35,6 @@ const APP_SHELL = [
   "js/gastronomia.js",
   "js/transporte.js",
   "js/buscar.js",
-  "js/chat.js",
   "js/partners.js",
   "js/afiliados.js",
   "js/estancia.js",

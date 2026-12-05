@@ -612,20 +612,6 @@ document.addEventListener("DOMContentLoaded", () => {
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener");
   }
 
-  function buildAssistantMessage(itinerary) {
-    const parts = itinerary.days.map((day) => {
-      const names = day.stops
-        .filter((s) => s.type !== "activity")
-        .map((s) => {
-          const item = resolveMapPoint({ collection: s.collection, id: s.id });
-          return item ? tr(item, s.collection, "nombre") : "";
-        })
-        .filter(Boolean);
-      return `${t("planner_day_label", { n: day.index })}: ${names.join(", ")}`;
-    });
-    return `${t("planner_assistant_intro")}\n${parts.join("\n")}\n${t("planner_assistant_ask")}`;
-  }
-
   /* ---------- render principal ---------- */
 
   function renderItinerary(itinerary) {
@@ -653,7 +639,6 @@ document.addEventListener("DOMContentLoaded", () => {
         <button class="btn btn-outline-dark" id="planner-copy-link">${Icon("external-link")} ${t("planner_copy_link")}</button>
         <button class="btn btn-outline-dark" id="planner-whatsapp">${Icon("send")} ${t("planner_share_whatsapp")}</button>
         <button class="btn btn-outline-dark" id="planner-pdf">${Icon("ticket")} ${t("planner_download_pdf")}</button>
-        <button class="btn btn-primary" id="planner-ask-assistant">${Icon("chat")} ${t("planner_ask_assistant")}</button>
       </div>
     `;
 
@@ -680,9 +665,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     document.getElementById("planner-whatsapp").addEventListener("click", () => shareWhatsApp(currentItinerary));
     document.getElementById("planner-pdf").addEventListener("click", () => window.print());
-    document.getElementById("planner-ask-assistant").addEventListener("click", () => {
-      window.location.href = `index.html?ask=${encodeURIComponent(buildAssistantMessage(currentItinerary))}`;
-    });
     resultEl.querySelectorAll(".planner-regenerate-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         regenerateStop(parseInt(btn.dataset.day, 10), parseInt(btn.dataset.stop, 10));
