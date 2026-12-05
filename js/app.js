@@ -6,7 +6,6 @@ function trackEvent(name, props) {
 
 document.addEventListener("DOMContentLoaded", () => {
   setupStaticIcons();
-  setupThemeToggle();
   setupNav();
   setupHeaderScroll();
   setupLightbox();
@@ -278,27 +277,6 @@ function setupInstallBanner() {
       banner.remove();
     });
   }
-}
-
-function setupThemeToggle() {
-  const btn = document.querySelector(".theme-toggle");
-  if (!btn) return;
-
-  function applyTheme(theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-    btn.innerHTML = Icon(theme === "dark" ? "sun" : "moon");
-  }
-
-  const stored = localStorage.getItem("cordoba-theme");
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  let theme = stored || (prefersDark ? "dark" : "light");
-  applyTheme(theme);
-
-  btn.addEventListener("click", () => {
-    theme = theme === "dark" ? "light" : "dark";
-    localStorage.setItem("cordoba-theme", theme);
-    applyTheme(theme);
-  });
 }
 
 function setupStaticIcons() {

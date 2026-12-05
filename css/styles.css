@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --terracota: #bd4e2a;
   --terracota-dark: #8c3a22;
   --ocre: #d99b46;
@@ -19,17 +20,6 @@
   --font-display: "Playfair Display", "Georgia", serif;
   --font-body: "Inter", "Segoe UI", sans-serif;
   --header-h: 74px;
-}
-
-:root[data-theme="dark"] {
-  --crema: #1c1712;
-  --blanco-cal: #241e17;
-  --blanco: #2c251c;
-  --texto: #f3ead9;
-  --texto-suave: #c9b9a0;
-  --borde: #3d3327;
-  --sombra: 0 4px 16px rgba(0, 0, 0, 0.4);
-  --sombra-hover: 0 18px 36px rgba(0, 0, 0, 0.55);
 }
 
 body,
@@ -235,38 +225,6 @@ h1, h2, h3 {
   background: var(--blanco);
 }
 
-.theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: none;
-  background: none;
-  color: var(--blanco);
-  cursor: pointer;
-  transition: color 0.3s ease, background 0.15s ease, transform 0.2s ease;
-}
-
-.theme-toggle:hover {
-  background: rgba(255, 255, 255, 0.2);
-  transform: rotate(15deg);
-}
-
-.theme-toggle .icon {
-  width: 17px;
-  height: 17px;
-}
-
-.site-header.solid .theme-toggle {
-  color: var(--terracota-dark);
-}
-
-.site-header.solid .theme-toggle:hover {
-  background: var(--blanco);
-}
-
 .lang-switch {
   display: flex;
   gap: 2px;
@@ -374,7 +332,6 @@ h1, h2, h3 {
 
   /* Área táctil mínima de 44px en botones de icono */
   .nav-search-link,
-  .theme-toggle,
   .lightbox-close,
   .map-sheet-close,
   .chat-close,
@@ -743,10 +700,6 @@ h1, h2, h3 {
   opacity: 0.05;
   pointer-events: none;
   z-index: 0;
-}
-
-:root[data-theme="dark"] .section:nth-of-type(even)::before {
-  opacity: 0.07;
 }
 
 .section:nth-of-type(even) > * {
