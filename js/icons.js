@@ -11,7 +11,7 @@ const ICON_PATHS = {
   calendar:
     '<rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
   utensils:
-    '<path d="M7 3v7a2 2 0 0 0 2 2v9M7 3v7a2 0 0 1-2 2M11 3v7"/><path d="M17 3c-1.5 0-2.5 1.5-2.5 4v4h5v-4c0-2.5-1-4-2.5-4Zm0 8v10"/>',
+    '<path d="M5 3v6a3 3 0 0 0 6 0V3M8 3v18"/><path d="M17 3c-1.5 0-2.5 1.5-2.5 4v4h5v-4c0-2.5-1-4-2.5-4Zm0 8v10"/>',
   bus: '<rect x="3.5" y="5" width="17" height="12" rx="2.5"/><path d="M3.5 12h17M7 17v2M17 17v2"/><circle cx="7.5" cy="19.5" r="1.2"/><circle cx="16.5" cy="19.5" r="1.2"/>',
   bike: '<circle cx="6" cy="17" r="3.3"/><circle cx="18" cy="17" r="3.3"/><path d="m9 17 3-8h3l2.5 4M9 17h6l-3-8-2-3H7"/>',
   taxi: '<path d="M5 17V10l1.6-4.2A2 2 0 0 1 8.5 4.5h7a2 2 0 0 1 1.9 1.3L19 10v7"/><path d="M5 17h14M5 17v2M19 17v2"/><circle cx="8" cy="17" r="1.2"/><circle cx="16" cy="17" r="1.2"/>',
